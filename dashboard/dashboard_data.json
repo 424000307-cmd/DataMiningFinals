@@ -1,0 +1,499 @@
+{
+  "overview": {
+    "total_orders": 5000,
+    "total_columns": 23,
+    "customers": 1858,
+    "products": 500,
+    "returned_orders": 1450,
+    "not_returned_orders": 3550,
+    "return_rate": 29.0,
+    "date_start": "2022-01-01",
+    "date_end": "2025-09-03",
+    "total_return_cost": 290000.0,
+    "avg_days_to_return": 31.7
+  },
+  "model": {
+    "name": "Random Forest Classifier",
+    "accuracy": 57.7,
+    "precision": 35.23,
+    "recall": 55.9,
+    "f1": 43.22,
+    "roc_auc": 0.5932,
+    "baseline_accuracy": 71.2,
+    "train_size": 4000,
+    "test_size": 1000,
+    "confusion_matrix": {
+      "tn": 416,
+      "fp": 296,
+      "fn": 127,
+      "tp": 161
+    }
+  },
+  "segments": {
+    "Product_Category": [
+      {
+        "label": "Clothing",
+        "orders": 1766,
+        "returned": 661,
+        "return_rate": 37.43
+      },
+      {
+        "label": "Home Appliances",
+        "orders": 476,
+        "returned": 122,
+        "return_rate": 25.63
+      },
+      {
+        "label": "Electronics",
+        "orders": 1244,
+        "returned": 314,
+        "return_rate": 25.24
+      },
+      {
+        "label": "Toys",
+        "orders": 752,
+        "returned": 181,
+        "return_rate": 24.07
+      },
+      {
+        "label": "Books",
+        "orders": 762,
+        "returned": 172,
+        "return_rate": 22.57
+      }
+    ],
+    "Shipping_Method": [
+      {
+        "label": "Standard",
+        "orders": 1683,
+        "returned": 495,
+        "return_rate": 29.41
+      },
+      {
+        "label": "Express",
+        "orders": 1633,
+        "returned": 475,
+        "return_rate": 29.09
+      },
+      {
+        "label": "Next-Day",
+        "orders": 1684,
+        "returned": 480,
+        "return_rate": 28.5
+      }
+    ],
+    "Payment_Method": [
+      {
+        "label": "Credit Card",
+        "orders": 1235,
+        "returned": 383,
+        "return_rate": 31.01
+      },
+      {
+        "label": "COD",
+        "orders": 1213,
+        "returned": 370,
+        "return_rate": 30.5
+      },
+      {
+        "label": "Debit Card",
+        "orders": 1277,
+        "returned": 351,
+        "return_rate": 27.49
+      },
+      {
+        "label": "Wallet",
+        "orders": 1275,
+        "returned": 346,
+        "return_rate": 27.14
+      }
+    ],
+    "Discount_Band": [
+      {
+        "label": "0-10%",
+        "orders": 977,
+        "returned": 235,
+        "return_rate": 24.05
+      },
+      {
+        "label": "10-20%",
+        "orders": 1005,
+        "returned": 270,
+        "return_rate": 26.87
+      },
+      {
+        "label": "20-30%",
+        "orders": 1054,
+        "returned": 273,
+        "return_rate": 25.9
+      },
+      {
+        "label": "30-40%",
+        "orders": 943,
+        "returned": 332,
+        "return_rate": 35.21
+      },
+      {
+        "label": "40-50%",
+        "orders": 1021,
+        "returned": 340,
+        "return_rate": 33.3
+      }
+    ],
+    "Age_Group": [
+      {
+        "label": "18-25",
+        "orders": 845,
+        "returned": 246,
+        "return_rate": 29.11
+      },
+      {
+        "label": "26-35",
+        "orders": 1025,
+        "returned": 302,
+        "return_rate": 29.46
+      },
+      {
+        "label": "36-45",
+        "orders": 1048,
+        "returned": 311,
+        "return_rate": 29.68
+      },
+      {
+        "label": "46-55",
+        "orders": 1032,
+        "returned": 284,
+        "return_rate": 27.52
+      },
+      {
+        "label": "56-65",
+        "orders": 1050,
+        "returned": 307,
+        "return_rate": 29.24
+      }
+    ]
+  },
+  "return_reasons": {
+    "All": [
+      {
+        "reason": "Defective",
+        "count": 382,
+        "share": 26.34
+      },
+      {
+        "reason": "Changed Mind",
+        "count": 379,
+        "share": 26.14
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 348,
+        "share": 24.0
+      },
+      {
+        "reason": "Size Issue",
+        "count": 341,
+        "share": 23.52
+      }
+    ],
+    "Books": [
+      {
+        "reason": "Changed Mind",
+        "count": 47,
+        "share": 27.33
+      },
+      {
+        "reason": "Size Issue",
+        "count": 44,
+        "share": 25.58
+      },
+      {
+        "reason": "Defective",
+        "count": 41,
+        "share": 23.84
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 40,
+        "share": 23.26
+      }
+    ],
+    "Clothing": [
+      {
+        "reason": "Defective",
+        "count": 179,
+        "share": 27.08
+      },
+      {
+        "reason": "Changed Mind",
+        "count": 166,
+        "share": 25.11
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 165,
+        "share": 24.96
+      },
+      {
+        "reason": "Size Issue",
+        "count": 151,
+        "share": 22.84
+      }
+    ],
+    "Electronics": [
+      {
+        "reason": "Changed Mind",
+        "count": 93,
+        "share": 29.62
+      },
+      {
+        "reason": "Defective",
+        "count": 77,
+        "share": 24.52
+      },
+      {
+        "reason": "Size Issue",
+        "count": 74,
+        "share": 23.57
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 70,
+        "share": 22.29
+      }
+    ],
+    "Home Appliances": [
+      {
+        "reason": "Defective",
+        "count": 33,
+        "share": 27.05
+      },
+      {
+        "reason": "Changed Mind",
+        "count": 31,
+        "share": 25.41
+      },
+      {
+        "reason": "Size Issue",
+        "count": 30,
+        "share": 24.59
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 28,
+        "share": 22.95
+      }
+    ],
+    "Toys": [
+      {
+        "reason": "Defective",
+        "count": 52,
+        "share": 28.73
+      },
+      {
+        "reason": "Wrong Item",
+        "count": 45,
+        "share": 24.86
+      },
+      {
+        "reason": "Changed Mind",
+        "count": 42,
+        "share": 23.2
+      },
+      {
+        "reason": "Size Issue",
+        "count": 42,
+        "share": 23.2
+      }
+    ]
+  },
+  "feature_importance": {
+    "model": [
+      {
+        "feature": "Product_Category_Clothing",
+        "importance": 0.17109
+      },
+      {
+        "feature": "Discount_Applied",
+        "importance": 0.14564
+      },
+      {
+        "feature": "Discount_Amount",
+        "importance": 0.09714
+      },
+      {
+        "feature": "Price_vs_Category_Median",
+        "importance": 0.05967
+      },
+      {
+        "feature": "Order_Value",
+        "importance": 0.0567
+      },
+      {
+        "feature": "Product_Price",
+        "importance": 0.05235
+      },
+      {
+        "feature": "User_Avg_Prior_Spend",
+        "importance": 0.03891
+      },
+      {
+        "feature": "Order_Value_vs_User_Avg",
+        "importance": 0.03646
+      },
+      {
+        "feature": "User_Days_Since_Last_Order",
+        "importance": 0.03528
+      },
+      {
+        "feature": "Product_Prior_Orders",
+        "importance": 0.03268
+      },
+      {
+        "feature": "Product_Prior_Return_Rate",
+        "importance": 0.03244
+      },
+      {
+        "feature": "Product_Category_Books",
+        "importance": 0.02988
+      },
+      {
+        "feature": "User_Age",
+        "importance": 0.02818
+      },
+      {
+        "feature": "Order_Month",
+        "importance": 0.02796
+      },
+      {
+        "feature": "Order_DayOfWeek",
+        "importance": 0.02394
+      }
+    ],
+    "permutation": [
+      {
+        "feature": "Product_Category",
+        "importance": 0.07098,
+        "std": 0.00915
+      },
+      {
+        "feature": "Discount_Applied",
+        "importance": 0.00989,
+        "std": 0.01129
+      },
+      {
+        "feature": "Order_DayOfWeek",
+        "importance": 0.00297,
+        "std": 0.00237
+      },
+      {
+        "feature": "User_Avg_Prior_Spend",
+        "importance": 0.00272,
+        "std": 0.00165
+      },
+      {
+        "feature": "User_Gender",
+        "importance": 0.00179,
+        "std": 0.00161
+      },
+      {
+        "feature": "Payment_Method",
+        "importance": 0.00115,
+        "std": 0.00133
+      },
+      {
+        "feature": "User_Days_Since_Last_Order",
+        "importance": 0.00114,
+        "std": 0.0014
+      },
+      {
+        "feature": "User_Prior_Orders",
+        "importance": 0.00059,
+        "std": 0.00028
+      },
+      {
+        "feature": "Shipping_Method",
+        "importance": 0.00025,
+        "std": 0.00154
+      },
+      {
+        "feature": "Order_Month",
+        "importance": 7e-05,
+        "std": 0.00081
+      },
+      {
+        "feature": "Product_Price",
+        "importance": -4e-05,
+        "std": 0.00119
+      },
+      {
+        "feature": "User_Prior_Return_Rate",
+        "importance": -0.00032,
+        "std": 0.00099
+      },
+      {
+        "feature": "Order_Quantity",
+        "importance": -0.00048,
+        "std": 0.00057
+      },
+      {
+        "feature": "User_Prior_Returns",
+        "importance": -0.00049,
+        "std": 0.00041
+      },
+      {
+        "feature": "Order_Value_vs_User_Avg",
+        "importance": -0.00057,
+        "std": 0.00091
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "title": "Dataset",
+      "points": [
+        "5,000 orders, 1,858 customers, 500 products.",
+        "Orders span 2022-01-01 to 2025-09-03.",
+        "Target Return_Status is imbalanced: 29.0% of orders were returned.",
+        "No missing values or duplicate rows were found."
+      ]
+    },
+    {
+      "title": "Preprocessing",
+      "points": [
+        "Dates parsed and orders sorted chronologically.",
+        "Order_Value verified against price, quantity and discount.",
+        "Categorical fields one-hot encoded inside the model pipeline.",
+        "Scaling skipped because tree-based models do not need it."
+      ]
+    },
+    {
+      "title": "Feature Engineering",
+      "points": [
+        "Customer history: prior orders, prior returns, smoothed return rate, average prior spend, days since last order.",
+        "Product history: prior orders and smoothed return rate.",
+        "Product attributes: price versus category median, discount amount.",
+        "Order timing: month and day of week."
+      ]
+    },
+    {
+      "title": "Leakage Control",
+      "points": [
+        "Excluded post-return fields: Return_Reason, Days_to_Return, Return_Cost, Profit_Loss, CO2_Saved, Waste_Avoided.",
+        "History features only use orders from strictly earlier dates.",
+        "Training uses the oldest 80% of orders; testing uses the newest 20%.",
+        "Identifiers are used only to build history, never as raw features."
+      ]
+    },
+    {
+      "title": "Model",
+      "points": [
+        "Random Forest with 300 trees, max depth 5, min leaf size 40 and balanced class weights on 31 encoded features.",
+        "Train size 4,000; test size 1,000.",
+        "Majority-class baseline accuracy is 71.2%.",
+        "ROC-AUC of 0.593 (0.5 is random guessing) shows how little signal the features carry.",
+        "Balanced class weights trade overall accuracy for better recall on returned orders."
+      ]
+    }
+  ]
+}
