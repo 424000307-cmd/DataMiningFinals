@@ -38,6 +38,13 @@ cd dashboard
 python -m http.server 8000
 ```
 
+A few things to check:
+
+Test it once from scratch. Clone the repo into a new empty folder, such as your Desktop, and run exactly these commands. If it works there, it will work for anyone. If your repo is Private, other people will get a "repository not found" error when cloning unless you add them under Settings → Collaborators, so make it Public if you want classmates or your instructor to clone without that step.
+PowerShell may block .venv\Scripts\activate. If you see "running scripts is disabled on this system", run this once in that terminal, then activate again:
+```
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
 On macOS or Linux, activate the environment with `source .venv/bin/activate`.
 
 Open http://localhost:8000 in a browser. Keep the terminal running while you use the page.
