@@ -25,8 +25,8 @@ Fundamentals of Data Mining 1 project. A Random Forest classifier predicts `Retu
 Requires Python 3.9+ and Git.
 
 ```
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/424000307-cmd/DataMiningFinals.git
+cd DataMiningFinals
 
 python -m venv .venv
 .venv\Scripts\activate
